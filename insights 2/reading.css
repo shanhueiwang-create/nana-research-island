@@ -1,0 +1,24 @@
+.reader{max-width:950px;margin:0 auto;padding:44px 24px 64px}
+.reader header{margin:0 0 28px}
+.reader h1{font-family:"Noto Serif TC","Noto Serif CJK TC",serif;font-size:clamp(28px,4.5vw,44px);color:#233d67;line-height:1.45;margin:10px 0 12px}
+.reader .en-title{font-size:clamp(15px,2.1vw,19px);color:#6a5b8e;margin:0 0 18px;line-height:1.5}
+.reader .byline{font-size:14px;color:#5c6176;line-height:1.8}
+.reader .lede{font-size:clamp(18px,2.5vw,22px);font-weight:600;color:#344a70;border-left:4px solid #c6a468;padding:12px 18px;background:#faf3e8;border-radius:0 12px 12px 0}
+.reader .paper{background:white;border:1px solid #e8e2ef;border-radius:22px;padding:clamp(18px,4vw,40px);margin:24px 0;box-shadow:0 12px 32px #26365b0a}
+.reader section{margin:0 0 30px}
+.reader h2{color:#29466c;font-size:clamp(21px,3vw,26px);line-height:1.5;margin:28px 0 10px}
+.reader p,.reader li{font-size:17px;line-height:1.9;overflow-wrap:anywhere}
+.reader figure{margin:24px 0}
+.reader figure img{display:block;width:100%;height:auto;border-radius:14px;background:#f2f5f8}
+.reader figcaption{font-size:13px;color:#616a7a;text-align:center;margin-top:9px;line-height:1.65}
+.reader blockquote{border-left:4px solid #79599e;background:#f5effa;padding:16px 20px;margin:24px 0;border-radius:0 12px 12px 0;font-size:19px;line-height:1.75;color:#48416b}
+.reader .note{font-size:14px;color:#586174;background:#f5f5f9;padding:16px;border-radius:12px;line-height:1.8}
+.reader .links{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.reader .link-button{display:inline-block;padding:11px 18px;background:#294878;color:white;border-radius:12px;text-decoration:none;font-weight:700}
+.reader .link-secondary{display:inline-block;padding:11px 18px;border:1px solid #c7c5d6;border-radius:12px;text-decoration:none}
+.reader a:focus-visible{outline:3px solid #ad8751;outline-offset:3px}
+.reader ul,.reader ol{padding-left:1.5em}
+.reader .principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.reader .principles div{background:#f7f4fa;border:1px solid #e7e0ed;border-radius:12px;padding:14px}
+.reader .principles b{display:block;color:#334b70;margin-bottom:4px}
+@media(max-width:650px){.reader{padding:26px 14px 45px}.reader .principles{grid-template-columns:1fr}.reader p,.reader li{font-size:16px}}
